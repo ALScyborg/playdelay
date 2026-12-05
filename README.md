@@ -2,8 +2,9 @@
 
 Landing + delay player for the **Big 12**, **Big Ten**, **ACC**, **SEC**, and independent **Notre Dame**. Football & men’s basketball schedules via ESPN. **Radio live** where a flagship station publishes a stream the browser can play. **Kansas State** stays coming-soon (SurferNetwork returns 401). **Ole Miss** is not listed (WOXF 105.1 has no public mount). **Free for now:** create a Supabase account, sign in, pick a team, then play.
 
-- Live (GitHub Pages): https://alscyborg.github.io/playdelay/
-- Custom domain: https://playdelay.app/
+- Primary URL: https://playdelay.net/ (GitHub Pages custom domain)
+- GitHub Pages project URL: https://alscyborg.github.io/playdelay/
+- playdelay.app is the previous custom domain and is not served by Pages. Redirect it at Namecheap to https://playdelay.net. Support email stays support@playdelay.app.
 
 ## Flow
 
